@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basil & Bloom — Neighborhood Cafe</title>
+  <meta name="description" content="Basil & Bloom is a fresh, modern neighborhood cafe serving honest food, specialty coffee, and good mornings." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container">
+      <a href="#top" class="brand">
+        <span class="brand-mark">Y&amp;O</span>
+        <span class="brand-name">YOSRA &amp; OURTAZNI</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">Story</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#visit" class="nav-link">Visit</a></li>
+      </ul>
+
+      <a href="#visit" class="btn btn-small btn-primary nav-cta">Reserve a table</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-shape hero-shape--one" aria-hidden="true"></div>
+    <div class="hero-shape hero-shape--two" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <p class="eyebrow reveal">Fresh · Local · Open daily from 7am</p>
+      <h1 class="hero-title reveal">
+        Good mornings <br />
+        start with <span class="italic">good food.</span>
+      </h1>
+      <p class="hero-sub reveal">
+        Basil &amp; Bloom is a neighborhood cafe pouring specialty coffee and
+        plating honest, seasonal food — the kind of place you come back to
+        every week, not just once.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#menu" class="btn btn-primary">See the menu</a>
+        <a href="#visit" class="btn btn-ghost">Book a table</a>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to content">
+      <span></span>
+    </a>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=1200&auto=format&fit=crop" alt="Barista preparing coffee behind the counter at Basil & Bloom" />
+        <div class="about-media-tag">Est. 2019</div>
+      </div>
+
+      <div class="about-copy">
+        <p class="eyebrow reveal">Our story</p>
+        <h2 class="section-title reveal">Small kitchen, big mornings.</h2>
+        <p class="reveal">
+          We started Basil &amp; Bloom out of a love for slow breakfasts and
+          well-pulled espresso. Every plate is built from what's in season,
+          sourced from growers we actually know by name.
+        </p>
+        <p class="reveal">
+          No shortcuts, no reheats — just a small kitchen doing a few things
+          properly, every single day.
+        </p>
+
+        <div class="about-stats reveal">
+          <div class="stat">
+            <span class="stat-number">6</span>
+            <span class="stat-label">years open</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">30+</span>
+            <span class="stat-label">local growers</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">4.9</span>
+            <span class="stat-label">average rating</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="menu" id="menu">
+    <div class="container">
+      <p class="eyebrow center reveal">What we're serving</p>
+      <h2 class="section-title center reveal">The menu</h2>
+
+      <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+        <button class="menu-tab is-active" data-tab="food" role="tab" aria-selected="true">
+          <span class="tab-index">01</span> Food
+        </button>
+        <button class="menu-tab" data-tab="drinks" role="tab" aria-selected="false">
+          <span class="tab-index">02</span> Drinks
+        </button>
+        <button class="menu-tab" data-tab="desserts" role="tab" aria-selected="false">
+          <span class="tab-index">03</span> Desserts
+        </button>
+        <span class="menu-tabs-indicator" id="tabIndicator" aria-hidden="true"></span>
+      </div>
+
+
+      <div class="menu-panels">
+
+        <div class="menu-panel is-active" data-panel="food" role="tabpanel">
+          <div class="menu-grid">
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Baked Ricotta Toast</h3>
+                <span class="price">$9</span>
+              </div>
+              <p>Sourdough, whipped ricotta, charred lemon, chili honey.</p>
+            </article>
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Soft Herb Omelette</h3>
+                <span class="price">$11</span>
+              </div>
+              <p>Three eggs, garden herbs, cultured butter, flaky salt.</p>
+            </article>
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Grain Bowl</h3>
+                <span class="price">$13</span>
+              </div>
+              <p>Farro, roasted squash, kale, tahini, pumpkin seed crunch.</p>
+            </article>
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Market Sandwich</h3>
+                <span class="price">$12</span>
+              </div>
+              <p>Whatever's fresh that morning, stacked on a semolina roll.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-panel" data-panel="drinks" role="tabpanel">
+          <div class="menu-grid">
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Bloom Espresso</h3>
+                <span class="price">$4</span>
+              </div>
+              <p>Our house blend, roasted weekly — bright and honeyed.</p>
+            </article>
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Oat Cortado</h3>
+                <span class="price">$5</span>
+              </div>
+              <p>Equal parts espresso and steamed oat milk, no foam fuss.</p>
+            </article>
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Citrus Cold Brew</h3>
+                <span class="price">$6</span>
+              </div>
+              <p>18-hour steeped cold brew, orange peel, soda top.</p>
+            </article>
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Matcha Bloom</h3>
+                <span class="price">$6</span>
+              </div>
+              <p>Ceremonial matcha, steamed milk of choice, light vanilla.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-panel" data-panel="desserts" role="tabpanel">
+          <div class="menu-grid">
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Olive Oil Cake</h3>
+                <span class="price">$7</span>
+              </div>
+              <p>Citrus glaze, mascarpone, toasted almonds.</p>
+            </article>
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Basque Cheesecake</h3>
+                <span class="price">$8</span>
+              </div>
+              <p>Burnt top, silky centre, a little sea salt.</p>
+            </article>
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Pistachio Cookie</h3>
+                <span class="price">$4</span>
+              </div>
+              <p>Brown butter, crushed pistachio, flaky salt finish.</p>
+            </article>
+            <article class="menu-item">
+              <div class="menu-item-top">
+                <h3>Affogato</h3>
+                <span class="price">$6</span>
+              </div>
+              <p>Vanilla bean gelato, hot shot of espresso, cocoa nib.</p>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <p class="eyebrow center reveal">A look inside</p>
+      <h2 class="section-title center reveal">Gallery</h2>
+
+      <div class="gallery-grid">
+        <img class="reveal" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=900&auto=format&fit=crop" alt="Latte art in a ceramic cup" />
+        <img class="reveal" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=900&auto=format&fit=crop" alt="Plated breakfast dish with eggs and greens" />
+        <img class="reveal" src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?q=80&w=900&auto=format&fit=crop" alt="Cafe interior with wooden tables and plants" />
+        <img class="reveal" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=900&auto=format&fit=crop" alt="Slice of citrus olive oil cake on a plate" />
+        <img class="reveal" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=900&auto=format&fit=crop" alt="Fresh pastries displayed on the counter" />
+        <img class="reveal" src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?q=80&w=900&auto=format&fit=crop" alt="Coffee beans being poured for roasting" />
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="container visit-grid">
+      <div class="visit-info reveal">
+        <p class="eyebrow">Come say hi</p>
+        <h2 class="section-title">Visit us</h2>
+
+        <ul class="info-list">
+          <li>
+            <span class="info-label">Address</span>
+            12 Almond Street, Riverside District
+          </li>
+          <li>
+            <span class="info-label">Hours</span>
+            Mon–Fri 7am–4pm · Sat–Sun 8am–3pm
+          </li>
+          <li>
+            <span class="info-label">Phone</span>
+            (555) 019-2044
+          </li>
+        </ul>
+      </div>
+
+      <form class="reserve-form reveal" id="reserveForm">
+        <h3>Reserve a table</h3>
+
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Your full name" />
+        </div>
+
+        <div class="form-row form-row--split">
+          <div>
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+          <div>
+            <label for="guests">Guests</label>
+            <select id="guests" name="guests">
+              <option>1</option>
+              <option selected>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5+</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="you@example.com" />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Confirm reservation</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand footer-brand">
+        <span class="brand-mark">B&amp;B</span>
+        <span class="brand-name">Basil &amp; Bloom</span>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Basil &amp; Bloom Cafe. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-social">
+        <a href="#top" aria-label="Instagram">IG</a>
+        <a href="#top" aria-label="Facebook">FB</a>
+        <a href="#top" aria-label="Email">✉</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
